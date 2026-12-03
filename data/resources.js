@@ -9,35 +9,35 @@
    ============================================================ */
 window.RESOURCES = [
   {
-    name: "Veterans & Military Crisis Line",
+    name: "Veterans & Military Crisis Line", gov: true,
     type: "Hotline", state: "National",
     description: "24/7 confidential crisis support for service members, veterans, and their families. Call, text, or chat.",
     url: "https://www.veteranscrisisline.net", phone: "Dial 988, then press 1 · Text 838255",
     tags: ["24/7", "Crisis"]
   },
   {
-    name: "DoD Safe Helpline",
+    name: "DoD Safe Helpline", gov: true,
     type: "Hotline", state: "National",
     description: "Anonymous, confidential sexual assault support for the DoD community, available 24/7 by phone, online chat, or text.",
     url: "https://www.safehelpline.org", phone: "877-995-5247",
     tags: ["24/7", "Anonymous", "Sexual assault"]
   },
   {
-    name: "Military OneSource",
+    name: "Military OneSource", gov: true,
     type: "Counseling", state: "National",
     description: "Free, confidential non-medical counseling sessions for service members and families — in person, by phone, or video. Using it does not get reported to your command.",
     url: "https://www.militaryonesource.mil", phone: "800-342-9647",
     tags: ["Free", "Confidential"]
   },
   {
-    name: "VA Military Sexual Trauma (MST) Care",
+    name: "VA Military Sexual Trauma (MST) Care", gov: true,
     type: "VA / Government", state: "National",
     description: "Free MST-related care through the VA. Every VA health care system has an MST Coordinator. You may be eligible even if you didn't report at the time.",
     url: "https://www.va.gov/health-care/health-needs-conditions/military-sexual-trauma/",
     tags: ["MST", "Free"]
   },
   {
-    name: "Vet Centers",
+    name: "Vet Centers", gov: true,
     type: "Counseling", state: "National",
     description: "Community-based counseling centers offering confidential readjustment and MST counseling for eligible veterans, service members, and families.",
     url: "https://www.vetcenter.va.gov", phone: "877-927-8387",
@@ -46,7 +46,7 @@ window.RESOURCES = [
   {
     name: "Protect Our Defenders",
     type: "Nonprofit", state: "National",
-    description: "Advocacy organization supporting survivors of military sexual assault and harassment, including help connecting with pro bono attorneys.",
+    description: "Advocacy organization supporting service members and veterans affected by military sexual assault and harassment, including help connecting with pro bono attorneys.",
     url: "https://www.protectourdefenders.com",
     tags: ["Advocacy", "Pro bono referrals"]
   },
