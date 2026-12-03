@@ -59,8 +59,14 @@ function renderChrome() {
             <p class="thanks" style="margin-top:8px">Thank you — you're on the list.</p>
           </form></div>
       </div>
-      <p class="fine">${SITE.name} is a community project in early development and is not affiliated with the Department of Defense, the VA, or any branch of service. Nothing on this site is legal or medical advice. Listings are informational only — always verify a provider before engaging. &copy; ${new Date().getFullYear()}</p>
+      <p class="fine">${SITE.name} is an independent community project and is not affiliated with, endorsed by, or acting on behalf of the Department of Defense, the VA, or any branch of service. Links to government resources are for convenience only. Nothing on this site is legal, medical, or mental-health advice. Listings are informational only — always verify a provider before engaging.</p>
+      <p class="fine legal-links">&copy; ${new Date().getFullYear()} ${SITE.name}. All rights reserved. &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms of Use</a></p>
     </div></footer>`);
+
+  document.querySelectorAll(".js-contact").forEach(el => {
+    if (SITE.contactEmail) el.innerHTML = `<a href="mailto:${SITE.contactEmail}">${SITE.contactEmail}</a>`;
+    else el.textContent = "the contact email we'll post here soon";
+  });
 
   const head = document.querySelector(".page-head");
   if (head) head.insertAdjacentHTML("beforeend", DECO);
