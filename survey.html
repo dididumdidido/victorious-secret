@@ -9,7 +9,7 @@
 <meta property="og:description" content="A short, anonymous survey for service members and veterans about harassment, sexual harassment, and assault. No name or email required.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#eeece7">
-<link rel="stylesheet" href="assets/style.css?v=20261203b">
+<link rel="stylesheet" href="assets/style.css?v=20261203c">
 </head>
 <body>
 <main id="main">
@@ -48,7 +48,7 @@
         <label class="choice"><input type="checkbox" name="experienced" value="Abuse of authority"> Abuse of authority</label>
         <label class="choice"><input type="checkbox" name="experienced" value="Sexual harassment"> Sexual harassment</label>
         <label class="choice"><input type="checkbox" name="experienced" value="Sexual assault"> Sexual assault</label>
-        <label class="choice"><input type="checkbox" name="experienced" value="Reprisal"> Reprisal or retaliation after reporting</label>
+        <label class="choice"><input type="checkbox" name="experienced" value="Reprisal"> Reprisal or retaliation after reporting <span class="tip"><button type="button" class="tip-btn" aria-expanded="false" aria-controls="tip-reprisal" aria-label="What is reprisal?">?</button><span class="tip-body" role="tooltip" id="tip-reprisal"><strong>Reprisal</strong>When someone takes, or threatens, an action against you — a bad evaluation, a move, a denied promotion, discipline — because you reported or spoke up.</span></span></label>
         <label class="choice"><input type="checkbox" name="experienced" value="None"> None of these</label>
       </fieldset>
       <fieldset><legend>Where were you assigned at the time?</legend>
@@ -63,9 +63,10 @@
     <div class="step">
       <h2>Getting help</h2>
       <fieldset><legend>Did you report it?</legend>
-        <label class="choice"><input type="radio" name="reported" value="Yes - restricted"> Yes, restricted report</label>
-        <label class="choice"><input type="radio" name="reported" value="Yes - unrestricted"> Yes, unrestricted report</label>
-        <label class="choice"><input type="radio" name="reported" value="Yes - IG / EO"> Yes, to IG or EO</label>
+        <p class="hint" style="margin:-2px 0 8px">Not sure what these mean? Hover or tap the <span class="tip-inline">?</span> — and see <a href="options.html" target="_blank" rel="noopener">Know your options</a> for the full picture.</p>
+        <label class="choice"><input type="radio" name="reported" value="Yes - restricted"> Yes, Restricted report <span class="tip"><button type="button" class="tip-btn" aria-expanded="false" aria-controls="tip-restricted" aria-label="What is a Restricted report?">?</button><span class="tip-body" role="tooltip" id="tip-restricted"><strong>Restricted report (sexual assault only)</strong>Confidential. You get medical care, counseling, advocacy, and legal advice — <strong>no investigation starts</strong> and your command isn't told who you are. Make it through a SARC, SAPR Victim Advocate (Army: SHARP), or a military healthcare provider. <em>Talk to a SARC before telling others — especially your chain of command — or you may lose this option.</em> You can switch to Unrestricted later.</span></span></label>
+        <label class="choice"><input type="radio" name="reported" value="Yes - unrestricted"> Yes, Unrestricted report <span class="tip"><button type="button" class="tip-btn" aria-expanded="false" aria-controls="tip-unrestricted" aria-label="What is an Unrestricted report?">?</button><span class="tip-body" role="tooltip" id="tip-unrestricted"><strong>Unrestricted report</strong>Your command is notified and military law enforcement (CID, NCIS, OSI, or CGIS) investigates. You still get care, advocacy, and a free military lawyer — plus access to a Military Protective Order, an Expedited Transfer, and retaliation reporting through SAPR. <em>Once made, it can't be changed back to Restricted.</em></span></span></label>
+        <label class="choice"><input type="radio" name="reported" value="Yes - IG / EO"> Yes, to the IG or Equal Opportunity (EO) <span class="tip"><button type="button" class="tip-btn" aria-expanded="false" aria-controls="tip-igeo" aria-label="What is IG and EO complaints?">?</button><span class="tip-body" role="tooltip" id="tip-igeo"><strong>EO vs. IG</strong><em>Equal Opportunity (EO)</em> handles harassment and discrimination complaints — informal, formal, or anonymous. The <em>Inspector General (IG)</em> handles reprisal and complaints that weren't handled properly. Reprisal complaints should be filed within 1 year.</span></span></label>
         <label class="choice"><input type="radio" name="reported" value="No"> No</label>
         <label class="choice"><input type="radio" name="reported" value="Prefer not to say"> Prefer not to say</label>
       </fieldset>
@@ -143,7 +144,7 @@
 </div>
 </div>
 </main>
-<script src="assets/main.js?v=20261203b"></script>
+<script src="assets/main.js?v=20261203c"></script>
 <script>
 (function(){
   const steps=[...document.querySelectorAll(".step")],bar=document.getElementById("bar");
