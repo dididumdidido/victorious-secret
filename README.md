@@ -1,4 +1,4 @@
-# Victorious Secret (VS)
+# Rally With Us
 
 Helping service members and veterans affected by harassment, sexual harassment, or assault **take back their power and find small victories on the road to healing.**
 
@@ -34,6 +34,16 @@ Forms run in *preview mode* until connected (nothing is sent). To collect respon
 1. Create a free account at [formspree.io](https://formspree.io) and make three forms: survey, provider, newsletter.
 2. In each form's settings, turn off IP address collection to protect respondents' anonymity.
 3. Paste each form URL into `SITE.forms` in `assets/main.js`.
+
+## Connecting rallywithus.org (IONOS)
+Do these in order — setting the custom domain in GitHub before DNS points to it will temporarily break the site.
+1. In IONOS → Domains & SSL → rallywithus.org → DNS, add:
+   - `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `CNAME` for `www` → `dididumdidido.github.io`
+   - Remove any default IONOS `A`/`AAAA` records for `@` that point elsewhere.
+2. Wait for DNS to update (minutes to a few hours).
+3. GitHub repo → Settings → Pages → Custom domain → `rallywithus.org` → Save. This creates the `CNAME` file.
+4. Once the DNS check passes, tick **Enforce HTTPS**.
 
 ## Publishing on GitHub Pages
 Repo → **Settings → Pages** → Source: *Deploy from a branch* → Branch: `main` / `(root)` → Save. The site appears at `https://<username>.github.io/<repo-name>/` within a minute or two.
