@@ -91,6 +91,22 @@ function wireQuickExit() {
   });
 }
 
+/* ---------- hover / tap explainers ---------- */
+function wireTips() {
+  const closeAll = except => document.querySelectorAll(".tip.open").forEach(t => {
+    if (t !== except) { t.classList.remove("open"); t.querySelector(".tip-btn").setAttribute("aria-expanded", "false"); }
+  });
+  document.querySelectorAll(".tip-btn").forEach(btn => {
+    btn.addEventListener("click", e => {
+      e.preventDefault(); e.stopPropagation();          // don't toggle a radio/checkbox it sits inside
+      const tip = btn.closest(".tip"), open = !tip.classList.contains("open");
+      closeAll(tip); tip.classList.toggle("open", open); btn.setAttribute("aria-expanded", open);
+    });
+  });
+  document.addEventListener("click", e => { if (!e.target.closest(".tip")) closeAll(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeAll(); });
+}
+
 /* ---------- forms (Formspree-compatible) ---------- */
 function wireForms() {
   document.querySelectorAll("form.js-form").forEach(form => {
@@ -130,4 +146,4 @@ function wireReveal() {
   els.forEach((el, i) => { el.classList.add("reveal"); el.style.transitionDelay = (i % 3) * 90 + "ms"; io.observe(el); });
 }
 
-document.addEventListener("DOMContentLoaded", () => { renderChrome(); wireQuickExit(); wireForms(); wireReveal(); });
+document.addEventListener("DOMContentLoaded", () => { renderChrome(); wireQuickExit(); wireTips(); wireForms(); wireReveal(); });
