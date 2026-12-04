@@ -26,8 +26,8 @@ const NAV = [
   ["survey.html", "Take the Survey"],
   ["results.html", "Results"],
   ["resources.html", "Find Help"],
+  ["options.html", "Your Options"],
   ["stories.html", "Stories"],
-  ["petition.html", "Petition"],
   ["providers.html", "For Providers"],
   ["about.html", "About"]
 ];
@@ -48,10 +48,11 @@ function renderChrome() {
     </div></header>`);
 
   document.body.insertAdjacentHTML("beforeend", `
+    <button class="quick-exit" type="button" title="Leave this site quickly (or press Esc twice). This does not erase your browsing history.">Quick exit <span aria-hidden="true">&times;</span></button>
     <footer class="site"><div class="moon-bg" style="color:#efe6d6">${MOON}</div><div class="wrap">
       <div class="cols">
-        <div><h4>${SITE.name}</h4><p>Helping service members and veterans affected by harassment, sexual harassment, or assault take back their power — and find small victories on the road to healing.</p></div>
-        <div><h4>Explore</h4><p><a href="survey.html">Anonymous survey</a><br><a href="results.html">Survey results</a><br><a href="resources.html">Find help</a><br><a href="providers.html">List your practice</a></p></div>
+        <div><h4>${SITE.name}</h4><p>Helping service members, Guard, Reserve, and veterans facing harassment, discrimination, retaliation, or assault take back their power — and find small victories on the road to healing.</p></div>
+        <div><h4>Explore</h4><p><a href="resources.html">Find help</a><br><a href="options.html">Know your options</a><br><a href="survey.html">Anonymous survey</a><br><a href="results.html">Survey results</a><br><a href="petition.html">Petition</a><br><a href="providers.html">List your practice</a><br><a href="commitments.html">Our commitments</a></p></div>
         <div><h4>Stay in the loop</h4>
           <form class="js-form" data-form="newsletter">
             <input type="email" name="email" placeholder="Email (optional, ~1/month)" aria-label="Email" required style="margin-bottom:8px">
@@ -75,6 +76,18 @@ function renderChrome() {
   btn.addEventListener("click", () => {
     const open = ul.classList.toggle("open");
     btn.setAttribute("aria-expanded", open);
+  });
+}
+
+/* ---------- quick exit ---------- */
+const EXIT_URL = "https://www.weather.com";
+function quickExit() { try { document.body.innerHTML = ""; } catch (e) {} window.location.replace(EXIT_URL); }
+function wireQuickExit() {
+  document.querySelector(".quick-exit")?.addEventListener("click", quickExit);
+  let last = 0;
+  document.addEventListener("keydown", e => {
+    if (e.key !== "Escape") return;
+    const now = Date.now(); if (now - last < 800) quickExit(); last = now;
   });
 }
 
@@ -117,4 +130,4 @@ function wireReveal() {
   els.forEach((el, i) => { el.classList.add("reveal"); el.style.transitionDelay = (i % 3) * 90 + "ms"; io.observe(el); });
 }
 
-document.addEventListener("DOMContentLoaded", () => { renderChrome(); wireForms(); wireReveal(); });
+document.addEventListener("DOMContentLoaded", () => { renderChrome(); wireQuickExit(); wireForms(); wireReveal(); });
