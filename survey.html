@@ -12,7 +12,7 @@
   <p class="eyebrow">Anonymous survey &middot; about 3 minutes</p>
   <h1>Your experience counts.</h1>
   <p>No name. No email. Answer only what you're comfortable with — every question is optional. Your answers help show that no one is alone in this, and help us build the resources people actually need.</p>
-  <p class="hint" style="margin-top:-6px">This survey is separate from everything else on the site, including any future financial help. We will never ask for your name, ID, or pay information here. <a href="privacy.html">How we protect your privacy</a></p>
+  <p class="hint" style="margin-top:-6px">This survey is separate from everything else on the site, including any future financial help. We will never ask for your name, ID, or pay information here. <strong>Taking this survey does not file a report with the military.</strong> <a href="privacy.html">How we protect your privacy</a></p>
 </div>
 <div class="wrap" style="max-width:760px;padding-bottom:72px">
   <div class="progress" aria-hidden="true"><span id="bar"></span></div>
@@ -38,7 +38,9 @@
     <div class="step">
       <h2>What happened</h2>
       <fieldset><legend>During your service, did you experience any of the following? <span class="hint">(check all that apply)</span></legend>
-        <label class="choice"><input type="checkbox" name="experienced" value="Harassment"> Harassment or hostile treatment</label>
+        <label class="choice"><input type="checkbox" name="experienced" value="Harassment"> Harassment, bullying, or hostile treatment</label>
+        <label class="choice"><input type="checkbox" name="experienced" value="Discrimination"> Discrimination</label>
+        <label class="choice"><input type="checkbox" name="experienced" value="Abuse of authority"> Abuse of authority</label>
         <label class="choice"><input type="checkbox" name="experienced" value="Sexual harassment"> Sexual harassment</label>
         <label class="choice"><input type="checkbox" name="experienced" value="Sexual assault"> Sexual assault</label>
         <label class="choice"><input type="checkbox" name="experienced" value="Reprisal"> Reprisal or retaliation after reporting</label>
@@ -89,7 +91,7 @@
       </fieldset>
       <div class="field"><label for="state">State you live in now <span class="hint">(optional — helps us find local providers)</span></label>
         <select id="state" name="state"><option value="">Prefer not to say</option><option value="AL">AL</option><option value="AK">AK</option><option value="AZ">AZ</option><option value="AR">AR</option><option value="CA">CA</option><option value="CO">CO</option><option value="CT">CT</option><option value="DE">DE</option><option value="DC">DC</option><option value="FL">FL</option><option value="GA">GA</option><option value="HI">HI</option><option value="ID">ID</option><option value="IL">IL</option><option value="IN">IN</option><option value="IA">IA</option><option value="KS">KS</option><option value="KY">KY</option><option value="LA">LA</option><option value="ME">ME</option><option value="MD">MD</option><option value="MA">MA</option><option value="MI">MI</option><option value="MN">MN</option><option value="MS">MS</option><option value="MO">MO</option><option value="MT">MT</option><option value="NE">NE</option><option value="NV">NV</option><option value="NH">NH</option><option value="NJ">NJ</option><option value="NM">NM</option><option value="NY">NY</option><option value="NC">NC</option><option value="ND">ND</option><option value="OH">OH</option><option value="OK">OK</option><option value="OR">OR</option><option value="PA">PA</option><option value="RI">RI</option><option value="SC">SC</option><option value="SD">SD</option><option value="TN">TN</option><option value="TX">TX</option><option value="UT">UT</option><option value="VT">VT</option><option value="VA">VA</option><option value="WA">WA</option><option value="WV">WV</option><option value="WI">WI</option><option value="WY">WY</option></select></div>
-      <div class="field"><label for="anything">Anything else you want us to know? <span class="hint">(optional — please don't include names or identifying details)</span></label>
+      <div class="field"><label for="anything">What would make this site more helpful to you? <span class="hint">(optional — please don't describe what happened or include names; this form isn't a report)</span></label>
         <textarea id="anything" name="comments"></textarea></div>
     </div>
 
@@ -113,7 +115,7 @@
     <p>That's a small victory — and it counts. You are not alone in this.</p>
     <div class="optin">
       <h3>Want to stay connected? <span class="tag">Optional</span></h3>
-      <p class="hint">This is a separate sign-up and is <strong>not linked to your survey answers</strong>. Skip it and your survey stays fully anonymous.</p>
+      <p class="hint">This is a separate sign-up and is <strong>not linked to your survey answers</strong>. Skip it and your survey stays separate and anonymous.</p>
       <form class="js-form" data-form="newsletter" data-hide-on-done=".optin-fields">
         <input type="hidden" name="source" value="survey-optin">
         <div class="optin-fields">

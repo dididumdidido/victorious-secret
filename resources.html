@@ -11,7 +11,7 @@
 <div class="wrap page-head">
   <p class="eyebrow">Resource directory</p>
   <h1>Find help.</h1>
-  <p>Independent lawyers, counselors, medical and holistic practitioners, and nonprofits who support service members and veterans. Independent and private resources are listed first; DoD and VA resources follow. National resources show up for every state.</p>
+  <p>Independent lawyers, counselors, medical and holistic practitioners, and nonprofits who support service members and veterans. Independent and private resources are listed first; DoD and VA resources follow. Listings are free — no one can pay for placement. National resources show up for every state.</p>
 </div>
 <div class="wrap" style="padding-bottom:72px">
   <div class="filters">
@@ -46,6 +46,11 @@
       <h3>${esc(r.name)}</h3>
       ${r.phone?`<p class="meta">${esc(r.phone)}</p>`:""}
       <p>${esc(r.description)}</p>
+      <div class="facts">
+        ${r.cost?`<b>Cost</b><span>${esc(r.cost)}</span>`:""}
+        ${r.availability?`<b>Availability</b><span>${esc(r.availability)}</span>`:""}
+        <b>Last reviewed</b><span>${r.reviewed?esc(r.reviewed):'<span class="unverified">Not yet verified</span>'}</span>
+      </div>
       ${(r.tags||[]).map(x=>`<span class="tag">${esc(x)}</span>`).join("")}
       ${r.url?`<p style="margin-top:8px"><a class="link" href="${esc(r.url)}" target="_blank" rel="noopener">Visit website &rarr;</a></p>`:""}
     </article>`).join("")||'<p>No matches yet. Try a different filter — or check back soon as the directory grows.</p>';
