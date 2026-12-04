@@ -16,7 +16,7 @@ window.STATS = {
 
   experienced: { // "check all that apply" — counts of people who checked each
     answered: 112,
-    counts: { "Harassment": 78, "Sexual harassment": 64, "Sexual assault": 31, "Reprisal": 45, "None": 9 }
+    counts: { "Harassment": 78, "Sexual harassment": 64, "Sexual assault": 31, "Reprisal": 45, "Discrimination": 38, "Abuse of authority": 52, "None": 9 }
   },
   reported: {
     counts: { "Yes - restricted": 14, "Yes - unrestricted": 26, "Yes - IG / EO": 12, "No": 51, "Prefer not to say": 9 }
