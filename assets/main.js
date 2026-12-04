@@ -5,8 +5,8 @@
    forms run in "preview mode" and nothing is sent anywhere.
    ============================================================ */
 const SITE = {
-  name: "Victorious Secret",
-  shortName: "VS",
+  name: "Rally With Us",
+  shortName: "RWU",
   tagline: "Take back your power. Find small victories on the road to healing.",
   contactEmail: "",            // e.g. "hello@yourdomain.org"
   forms: {
